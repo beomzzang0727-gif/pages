@@ -108,19 +108,19 @@ ul,ol{padding-left:20px;margin:6px 0}li{margin:5px 0}
 <tr><td>8주</td><td>무게는 그대로, 세트만 줄여 피로를 빼고 마지막 날 사진</td><td class="n">24</td></tr>
 </table>
 <p>종목은 8주 내내 같아요. 그래야 지난번 기록과 비교해서 늘고 있는지 알 수 있어요.</p>
-<h2>천국의 계단, 5주 만에 4단계 20분</h2>
-<p>일주일에 세 번, 뒤판 A · 뒤판 B · 천국의 계단 날에 웨이트를 먼저 하고 타요.</p>
+<h2>천국의 계단, 6주 만에 4단계 20분</h2>
+<p>12월 25일부터 일주일에 세 번(수 · 금 · 월), 웨이트를 먼저 하고 타요. 첫날 너무 숨이 차서 더 낮은 데서 시작해요.</p>
 <table>
-<tr><th>주</th><th>첫 번째 → 두 번째 → 세 번째</th></tr>
-<tr><td>1</td><td>3단계 1분 + 2단계 2분, 6번 → 3단계 2분 + 2단계 1분, 6번 → 같은 것</td></tr>
-<tr><td>2</td><td>3단계 3분 + 2단계 1분, 5번 → 같은 것 → <b>3단계 20분 쭉</b></td></tr>
-<tr><td>3</td><td>3단계 20분 → 4단계 1분 + 3단계 2분, 7번 → 같은 것</td></tr>
-<tr><td>4</td><td>4단계 2분 + 3단계 2분, 6번 → 같은 것 → 4단계 3분 + 3단계 1분, 6번</td></tr>
-<tr><td>5</td><td>4단계 3분 + 3단계 1분, 6번 → 가볍게 3단계 10분 → <b>4단계 20분 쭉</b></td></tr>
-<tr><td>6~7</td><td>4단계 25분 → 30분 → 5단계 1분 + 4단계 3분, 6번</td></tr>
-<tr><td>8</td><td>가볍게 두 번 → 마지막에 4단계 30분</td></tr>
+<tr><th>회차</th><th>첫 번째 → 두 번째 → 세 번째</th></tr>
+<tr><td>1~3</td><td>2단계 10분 쭉 → 3단계 1분 + 2단계 3분, 4번 → 3단계 1분 + 2단계 2분, 6번</td></tr>
+<tr><td>4~6</td><td>3단계 1분 + 2단계 2분, 6번 → 3단계 2분 + 2단계 1분, 6번 → 같은 것</td></tr>
+<tr><td>7~9</td><td>3단계 3분 + 2단계 1분, 5번 → 같은 것 → <b>3단계 20분 쭉</b></td></tr>
+<tr><td>10~12</td><td>3단계 20분 → 4단계 1분 + 3단계 2분, 7번 → 같은 것</td></tr>
+<tr><td>13~15</td><td>4단계 2분 + 3단계 2분, 6번 → 같은 것 → 4단계 3분 + 3단계 1분, 6번</td></tr>
+<tr><td>16~18</td><td>4단계 3분 + 3단계 1분, 6번 → 가볍게 3단계 10분 → <b>4단계 20분 쭉</b></td></tr>
 </table>
 <ul>
+<li><b>가슴이 조이거나 어지러우면 바로 내려와서 그날은 끝내요.</b> 쉬었다가 이어서 하지 않아요. 쉬어도 안 풀리면 119에 전화하세요.</li>
 <li>시작과 끝에 2단계로 2분씩 더 타요.</li>
 <li><b>끝까지 탔어요:</b> 다음 순서로. <b>못 끝냈어요:</b> 같은 걸 한 번 더. <b>너무 쉬웠어요:</b> 다음 단계로 건너뛰어요.</li>
 <li>센 구간에서도 짧은 문장은 말할 수 있어야 해요. 손잡이에 매달려 탔으면 못 끝낸 걸로 쳐요.</li>
@@ -218,12 +218,13 @@ const D=[
 {n:'천국의 계단 날',s:'뱃살 빼는 날',iv:1,st:1,x:[
 ['케이블 킥백',[3,3,3,3],'한쪽 12','1분','허리는 그대로 두고 엉덩이로만 뒤로 밀어요.','','힙 어브덕션 머신']]}];
 // 천국의 계단: [할 일, 총 시간]
-const ST=[['3단계 1분 + 2단계 2분 × 6번',22],['3단계 2분 + 2단계 1분 × 6번',22],['3단계 3분 + 2단계 1분 × 5번',24],['3단계 20분 쭉',24],['4단계 1분 + 3단계 2분 × 7번',25],['4단계 2분 + 3단계 2분 × 6번',28],['4단계 3분 + 3단계 1분 × 6번',28],['4단계 20분 쭉, 도전!',24],['4단계 25분 쭉',29],['4단계 30분 쭉',34],['5단계 1분 + 4단계 3분 × 6번',28],['가볍게 3단계 10분',14]];
-// 주 3번 × 8주 순서(ST 번호)
-const SQ=[0,1,1, 2,2,3, 3,4,4, 5,5,6, 6,11,7, 8,8,9, 9,10,10, 4,11,9];
-function spos(day){let k=0;for(let i=0;i<day;i++){if(!D[i%7].st)continue;const v=L.sr?.[i];if(v==='e'){let j=k+1;while(j<23&&(SQ[j]===SQ[k]||SQ[j]===11))j++;k=j}else if(v==='y'||(!v&&i>=today()))k++;k=Math.min(k,23)}return k}
+const ST=[['3단계 1분 + 2단계 2분 × 6번',22],['3단계 2분 + 2단계 1분 × 6번',22],['3단계 3분 + 2단계 1분 × 5번',24],['3단계 20분 쭉',24],['4단계 1분 + 3단계 2분 × 7번',25],['4단계 2분 + 3단계 2분 × 6번',28],['4단계 3분 + 3단계 1분 × 6번',28],['4단계 20분 쭉, 도전!',24],['4단계 25분 쭉',29],['4단계 30분 쭉',34],['5단계 1분 + 4단계 3분 × 6번',28],['가볍게 3단계 10분',14],['2단계 10분 쭉',14],['3단계 1분 + 2단계 3분 × 4번',20]];
+// 12월 25일부터의 순서(ST 번호). hold = 가슴 증상으로 가볍게 하는 중
+const SQ=[12,13,0, 0,1,1, 2,2,3, 3,4,4, 5,5,6, 6,11,7, 8,8,9, 9,10,10];
+const easy=()=>L.hold===true;
+function spos(day){let k=0;for(let i=L.ok??2;i<day;i++){if(!D[i%7].st)continue;const v=L.sr?.[i];if(v==='e'){let j=k+1;while(j<23&&(SQ[j]===SQ[k]||SQ[j]===11))j++;k=j}else if(v==='y'||(!v&&i>=today()))k++;k=Math.min(k,23)}return k}
 const N=56,IDX=[0,1,2,2,-1,1,2,3],HARD=[2,3,6];
-const sets=(x,w)=>IDX[w]<0?Math.ceil(x[1][0]/2):x[1][IDX[w]];
+const sets=(x,w)=>easy()||IDX[w]<0?Math.ceil(x[1][0]/2):x[1][IDX[w]];
 const $=s=>document.querySelector(s),W='일월화수목금토';
 let L={};try{L=JSON.parse(localStorage.winterLog||'{}')}catch(e){}
 let start=L.start||'2026-12-22';
@@ -231,28 +232,33 @@ const dt=i=>{const [y,m,d]=start.split('-').map(Number);return new Date(y,m-1,d+
 const today=()=>{const n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-dt(0))/864e5)};
 let cur=Math.max(0,Math.min(N-1,today()));
 const save=()=>{try{localStorage.winterLog=JSON.stringify(L)}catch(e){}};
-function left(nm,w){if(w===4)return '무게 10% 낮추고 4개 남기고';if(w===0)return '2개 남기고';if(nm==='바벨 벤치프레스')return '1개 남기고';return HARD.includes(w)?'1개 남기고, 마지막 세트는 끝까지':'1개 남기고'}
+function left(nm,w){if(easy())return '평소 무게의 60%로, 4개 남기고';if(w===4)return '무게 10% 낮추고 4개 남기고';if(w===0)return '2개 남기고';if(nm==='바벨 벤치프레스')return '1개 남기고';return HARD.includes(w)?'1개 남기고, 마지막 세트는 끝까지':'1개 남기고'}
 function prev(nm){for(let d=cur-1;d>=0;d--){const r=L['d'+d]?.[nm];if(r&&r.some(v=>v&&(v[0]||v[1])))return dt(d).getMonth()+1+'/'+dt(d).getDate()+'  '+r.filter(v=>v&&(v[0]||v[1])).map(v=>(v[0]||'맨몸')+(v[0]?'kg':'')+' × '+(v[1]||'?')).join(', ')}return ''}
 function draw(){
 const w=cur/7|0,d=D[cur%7],t=dt(cur);
 let h=`<div class="top"><button class="b" id="p" ${cur?'':'disabled'} aria-label="전날">이전</button><span>${w+1}주차 · ${t.getMonth()+1}월 ${t.getDate()}일 ${W[t.getDay()]}${cur===today()?' · 오늘':''}</span><button class="b" id="n" ${cur<N-1?'':'disabled'} aria-label="다음 날">다음</button></div><h1>${d.n}</h1><p class="m">${d.s}</p>`;
-if(d.rest)h+=`<div class="c"><h3>오늘 할 일</h3><ul><li>헬스장은 쉬고 밖에서 빠르게 40~60분 걷기</li><li>아침에 체중, 배꼽 높이 허리둘레</li><li>첫날과 같은 자리에서 앞·옆 사진</li></ul></div>`;
-if(w===4&&!d.rest)h+=`<div class="note">가볍게 하는 주예요. ${d.iv?"천국의 계단만 도전하고 나머지는 가볍게 해요.":"힘이 남아도 더 하지 마세요."} 밥은 매일 한 공기 더 드세요.</div>`;
+if(easy())h+=`<div class="note"><b>진료 전까지 가볍게 하는 중이에요.</b><br>천국의 계단은 쉬고, 웨이트는 절반만 숨을 참지 말고 해요. 가슴이 조이면 바로 멈추고 그날은 끝내요.<p><button class="b" id="ok">진료에서 운동해도 된다고 들었어요</button></p></div>`;
+if(d.rest)h+=`<div class="c"><h3>오늘 할 일</h3><ul><li>헬스장은 쉬고 밖에서 ${easy()?'편하게 30분':'빠르게 40~60분'} 걷기</li><li>아침에 체중, 배꼽 높이 허리둘레</li><li>첫날과 같은 자리에서 앞·옆 사진</li></ul></div>`;
+if(w===4&&!d.rest)h+=`<div class="note">가볍게 하는 주예요. 힘이 남아도 더 하지 마세요. 밥은 매일 한 공기 더 드세요.</div>`;
 if(cur===N-1)h+=`<div class="note">8주 마지막 날이에요. 첫날과 같은 자리에서 사진을 찍고 체중, 허리둘레를 비교해 보세요.</div>`;
 if(cur===0)h+=`<div class="note">오늘 운동 전에 체중, 허리둘레, 앞·옆 사진을 남겨 두세요. 8주 뒤에 비교할 기준이에요.</div>`;
-const stair=()=>{const k=spos(cur),[what,T]=ST[SQ[k]],v=L.sr?.[cur],nx=SQ.slice(k+1).find(q=>q!==SQ[k]);
-return `<div class="c"><h3>천국의 계단 ${T}분</h3><div class="do">${what}</div><p>시작 2분과 마지막 2분은 2단계로 천천히.</p><p>가슴을 들고, 발은 뒤꿈치까지 디뎌요. 손잡이는 살짝만 잡고 몸을 기대지 마세요. <a href="${Y}zeokcdKDUNY?t=42">영상</a></p><p class="m">숨이 너무 차면 멈추지 말고 한 단계 내려요. 허리가 불편하면 그날은 경사 걷기 20분으로 바꿔요.</p>${d.iv?`<p><b>끝나고 걷기 ${w===4?10:20}분.</b> 숨이 편해지는 속도로.</p>`:''}<p><b>타고 나서 눌러 주세요</b></p><div class="sr">${[['y','끝까지 탔어요'],['n','못 끝냈어요'],['e','너무 쉬웠어요']].map(([q,t])=>`<button class="b" data-sr="${q}" aria-pressed="${v===q}">${t}</button>`).join('')}</div><p class="m">${v==='n'?'괜찮아요. 다음번에 같은 걸 한 번 더 해요.':v?`다음번: ${ST[SQ[spos(cur+1)]][0]}`:nx===undefined?'':'안 누르면 다음번에도 같은 게 나와요.'}</p></div>`};
+const walk=`<div class="c"><h3>평지 걷기</h3><div class="do">20~30분</div><p>옆 사람과 편하게 말할 수 있는 속도로 걸어요. 경사는 0.</p></div>`;
+const stair=()=>{if(easy())return walk;const k=spos(cur),[what,T]=ST[SQ[k]],v=L.sr?.[cur],nx=SQ.slice(k+1).find(q=>q!==SQ[k]);
+return `<div class="c"><h3>천국의 계단 ${T}분</h3><div class="do">${what}</div><p>시작 2분과 마지막 2분은 2단계로 천천히.</p><p>가슴을 들고, 발은 뒤꿈치까지 디뎌요. 손잡이는 살짝만 잡고 몸을 기대지 마세요. <a href="${Y}zeokcdKDUNY?t=42">영상</a></p><p class="m"><b>가슴이 조이거나 어지러우면 바로 내려와서 그날은 끝내요.</b> 숨만 차면 한 단계 내려요. 허리가 불편하면 그날은 경사 걷기 20분으로 바꿔요.</p>${d.iv?`<p><b>끝나고 걷기 ${w===4?10:20}분.</b> 숨이 편해지는 속도로.</p>`:''}<p><b>타고 나서 눌러 주세요</b></p><div class="sr">${[['y','끝까지 탔어요'],['n','못 끝냈어요'],['e','너무 쉬웠어요']].map(([q,t])=>`<button class="b" data-sr="${q}" aria-pressed="${v===q}">${t}</button>`).join('')}</div><p><button class="b" id="ch">가슴이 조였어요</button></p><p class="m">${v==='n'?'괜찮아요. 다음번에 같은 걸 한 번 더 해요.':v?`다음번: ${ST[SQ[spos(cur+1)]][0]}`:nx===undefined?'':'안 누르면 다음번에도 같은 게 나와요.'}</p></div>`};
 if(d.iv)h+=stair();
 d.x.forEach((x,i)=>{const [nm,s,r,rs,tip,v,alt,pr,tech]=x,n=sets(x,w),pv=prev(nm),lg=L['d'+cur]?.[nm]||[];
 const hold=/팔로프|들고 걷기|니업|푸시업/.test(nm);
-h+=`<div class="c">${pr?`<div class="pair">${pr==='번갈아 1'?'다음 종목과 번갈아 하기':'앞 종목과 번갈아 하기'}</div>`:''}<h3>${nm}</h3><div class="do">${n}세트 × ${r}${/[0-9]$/.test(r)?'회':''}</div><p class="m">${hold?'':left(nm,w)+' 끝 · '}${rs==='바로'?'쉬지 않고 다음 종목으로':'세트 사이 '+rs}</p><p>${tip}${v?` <a href="${Y+v}">영상</a>`:''}</p>${tech&&HARD.includes(w)?`<p><b>마지막 세트:</b> 끝까지 한 뒤 ${tech}</p>`:''}${alt?`<p class="m">자리 없으면: ${alt}</p>`:''}${pv?`<p><b>지난번</b> ${pv}</p>`:''}<details ${lg.length?'open':''}><summary>기록하기</summary>`;
+h+=`<div class="c">${pr?`<div class="pair">${pr==='번갈아 1'?'다음 종목과 번갈아 하기':'앞 종목과 번갈아 하기'}</div>`:''}<h3>${nm}</h3><div class="do">${n}세트 × ${r}${/[0-9]$/.test(r)?'회':''}</div><p class="m">${hold?'':left(nm,w)+' 끝 · '}${rs==='바로'?'쉬지 않고 다음 종목으로':'세트 사이 '+rs}</p><p>${tip}${v?` <a href="${Y+v}">영상</a>`:''}</p>${tech&&!easy()&&HARD.includes(w)?`<p><b>마지막 세트:</b> 끝까지 한 뒤 ${tech}</p>`:''}${alt?`<p class="m">자리 없으면: ${alt}</p>`:''}${pv?`<p><b>지난번</b> ${pv}</p>`:''}<details ${lg.length?'open':''}><summary>기록하기</summary>`;
 for(let k=0;k<n;k++)h+=`<div class="row"><span class="m">${k+1}세트</span><input inputmode="decimal" data-n="${nm}" data-k="${k}" data-j="0" placeholder="무게 kg" aria-label="${nm} ${k+1}세트 무게" value="${lg[k]?.[0]||''}"><input inputmode="numeric" data-n="${nm}" data-k="${k}" data-j="1" placeholder="횟수" aria-label="${nm} ${k+1}세트 횟수" value="${lg[k]?.[1]||''}"></div>`;
 h+='</details></div>'});
 if(d.st&&!d.iv)h+=stair();
-if(d.z)h+=`<div class="c"><h3>경사 걷기</h3><div class="do">${w===4?20:d.z===2?40:30}분</div><p class="m">경사 8~10, 속도 5~5.5. 말은 되지만 노래는 안 되는 정도. <a href="${Y}LKR07K9Azug?t=271">영상</a></p></div>`;
+if(d.z&&easy())h+=walk;else if(d.z)h+=`<div class="c"><h3>경사 걷기</h3><div class="do">${w===4?20:d.z===2?40:30}분</div><p class="m">경사 8~10, 속도 5~5.5. 말은 되지만 노래는 안 되는 정도. <a href="${Y}LKR07K9Azug?t=271">영상</a></p></div>`;
 h+=`<p class="m">하루 걸음은 1만 보 이상. 아침 교정 10분은 규칙 탭에 있어요.</p><details><summary>시작 날짜 바꾸기 · 기록 옮기기</summary><p><label>시작 날짜<input type="date" id="sd" value="${start}"></label></p><button class="b" id="cp">기록 전체 복사</button><p class="m" id="cm">기록은 이 휴대폰 브라우저에만 저장돼요. 방문 기록을 지우면 함께 사라질 수 있으니 일주일에 한 번 복사해 메모에 붙여 두세요.</p></details>`;
 $('#w').innerHTML=h;
 document.querySelectorAll('[data-sr]').forEach(b=>b.onclick=()=>{const o=L.sr??={},q=b.dataset.sr;if(o[cur]===q)delete o[cur];else o[cur]=q;save();draw()});
+const ok=document.getElementById('ok'),ch=document.getElementById('ch');
+if(ok)ok.onclick=()=>{L.hold=false;L.ok=Math.max(2,today());save();draw();scrollTo(0,0)};
+if(ch)ch.onclick=()=>{L.hold=true;(L.sr??={})[cur]='n';save();draw();scrollTo(0,0);alert('오늘 운동은 여기서 끝내세요. 쉬어도 조이거나 식은땀, 어지러움이 있으면 119에 전화하세요. 지금 괜찮아도 다시 진료를 받으세요.')};
 $('#p').onclick=()=>{cur--;draw();scrollTo(0,0)};$('#n').onclick=()=>{cur++;draw();scrollTo(0,0)};
 $('#sd').onchange=e=>{if(!e.target.value)return;start=L.start=e.target.value;save();cur=Math.max(0,Math.min(N-1,today()));draw()};
 $('#cp').onclick=async()=>{let o='';for(let i=0;i<N;i++){const r=L['d'+i]||{},v=L.sr?.[i];let s=v?'천국의 계단 '+ST[SQ[spos(i)]][0]+': '+({y:'끝까지',n:'못 끝냄',e:'쉬움'})[v]+'\n':'';for(const k in r){const z=r[k].filter(v=>v&&(v[0]||v[1])).map(v=>(v[0]||'-')+'×'+(v[1]||'-'));if(z.length)s+=k+': '+z.join(', ')+'\n'}if(s)o+=(dt(i).getMonth()+1)+'/'+dt(i).getDate()+' '+D[i%7].n+'\n'+s+'\n'}

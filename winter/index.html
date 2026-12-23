@@ -26,6 +26,7 @@ input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;
 a{color:var(--ac)}details{margin-top:10px}summary{cursor:pointer;padding:6px 0;color:var(--mute)}
 table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 6px 9px 0}th{color:var(--mute);font-weight:600;font-size:13px}
 td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-right:0;padding-left:8px}
+.sr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sr .b{padding:6px 4px;font-size:15px}.sr [aria-pressed=true]{background:var(--soft);border-color:var(--ac);font-weight:700}
 .sum td{font-weight:700}.note{background:var(--soft);border-radius:10px;padding:12px 14px;margin:12px 0}
 ul,ol{padding-left:20px;margin:6px 0}li{margin:5px 0}
 :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
@@ -107,23 +108,23 @@ ul,ol{padding-left:20px;margin:6px 0}li{margin:5px 0}
 <tr><td>8주</td><td>무게는 그대로, 세트만 줄여 피로를 빼고 마지막 날 사진</td><td class="n">24</td></tr>
 </table>
 <p>종목은 8주 내내 같아요. 그래야 지난번 기록과 비교해서 늘고 있는지 알 수 있어요.</p>
-<h2>천국의 계단, 4분에서 20분으로</h2>
+<h2>천국의 계단, 5주 만에 4단계 20분</h2>
 <p>일주일에 세 번, 뒤판 A · 뒤판 B · 천국의 계단 날에 웨이트를 먼저 하고 타요.</p>
 <table>
-<tr><th>주</th><th>한 묶음</th><th class="n">평일</th></tr>
-<tr><td>1주</td><td>3단계 1분 + 2단계 2분</td><td class="n">4번, 16분</td></tr>
-<tr><td>2주</td><td>3단계 2분 + 2단계 1분</td><td class="n">5번, 19분</td></tr>
-<tr><td>3주</td><td>3단계 3분 + 2단계 1분</td><td class="n">4번, 20분</td></tr>
-<tr><td>4주</td><td>4단계 1분 + 3단계 2분</td><td class="n">6번, 22분</td></tr>
-<tr><td>5주</td><td>가볍게. 3단계 1분 + 2단계 2분</td><td class="n">3번, 13분</td></tr>
-<tr><td>6주</td><td>4단계 2분 + 3단계 2분</td><td class="n">5번, 24분</td></tr>
-<tr><td>7주</td><td>4단계 3분 + 3단계 1분</td><td class="n">5번, 24분</td></tr>
-<tr><td>8주</td><td>평일은 4단계 1분 + 3단계 2분. 마지막에 4단계 20분 도전</td><td class="n">4번, 16분</td></tr>
+<tr><th>주</th><th>첫 번째 → 두 번째 → 세 번째</th></tr>
+<tr><td>1</td><td>3단계 1분 + 2단계 2분, 6번 → 3단계 2분 + 2단계 1분, 6번 → 같은 것</td></tr>
+<tr><td>2</td><td>3단계 3분 + 2단계 1분, 5번 → 같은 것 → <b>3단계 20분 쭉</b></td></tr>
+<tr><td>3</td><td>3단계 20분 → 4단계 1분 + 3단계 2분, 7번 → 같은 것</td></tr>
+<tr><td>4</td><td>4단계 2분 + 3단계 2분, 6번 → 같은 것 → 4단계 3분 + 3단계 1분, 6번</td></tr>
+<tr><td>5</td><td>4단계 3분 + 3단계 1분, 6번 → 가볍게 3단계 10분 → <b>4단계 20분 쭉</b></td></tr>
+<tr><td>6~7</td><td>4단계 25분 → 30분 → 5단계 1분 + 4단계 3분, 6번</td></tr>
+<tr><td>8</td><td>가볍게 두 번 → 마지막에 4단계 30분</td></tr>
 </table>
 <ul>
-<li>시간에는 시작과 끝 2분씩이 들어 있어요. 천국의 계단 날은 한 묶음 더 타요(5주, 8주 제외).</li>
-<li>센 구간에서 <b>짧은 문장은 말할 수 있을 정도</b>가 맞아요. 한 마디도 못 하면 한 단계 내려요.</li>
-<li>세 번 중 두 번을 끝까지 못 했으면 다음 주에 같은 걸 한 번 더 해요.</li>
+<li>시작과 끝에 2단계로 2분씩 더 타요.</li>
+<li><b>끝까지 탔어요:</b> 다음 순서로. <b>못 끝냈어요:</b> 같은 걸 한 번 더. <b>너무 쉬웠어요:</b> 다음 단계로 건너뛰어요.</li>
+<li>센 구간에서도 짧은 문장은 말할 수 있어야 해요. 손잡이에 매달려 탔으면 못 끝낸 걸로 쳐요.</li>
+<li>무릎이나 허리가 다음 날까지 아프면 하루 쉬고 같은 걸 다시 해요.</li>
 <li>기계마다 단계별 속도가 달라요. 다른 헬스장에서는 숫자보다 숨찬 정도로 맞춰요.</li>
 </ul>
 <h2>허리가 안 좋을 때</h2>
@@ -216,8 +217,11 @@ const D=[
 {n:'천국의 계단 날',s:'뱃살 빼는 날',iv:1,st:1,x:[
 ['케이블 킥백',[3,3,3,3],'한쪽 12','1분','허리는 그대로 두고 엉덩이로만 뒤로 밀어요.','','힙 어브덕션 머신']]},
 {n:'쉬는 날',s:'체중, 허리둘레, 사진',rest:1,x:[]}];
-// [센 단계, 분, 쉬는 단계, 분, 묶음 수]
-const ST=[[3,1,2,2,4],[3,2,2,1,5],[3,3,2,1,4],[4,1,3,2,6],[3,1,2,2,3],[4,2,3,2,5],[4,3,3,1,5],[4,1,3,2,4]];
+// 천국의 계단: [할 일, 총 시간]
+const ST=[['3단계 1분 + 2단계 2분 × 6번',22],['3단계 2분 + 2단계 1분 × 6번',22],['3단계 3분 + 2단계 1분 × 5번',24],['3단계 20분 쭉',24],['4단계 1분 + 3단계 2분 × 7번',25],['4단계 2분 + 3단계 2분 × 6번',28],['4단계 3분 + 3단계 1분 × 6번',28],['4단계 20분 쭉, 도전!',24],['4단계 25분 쭉',29],['4단계 30분 쭉',34],['5단계 1분 + 4단계 3분 × 6번',28],['가볍게 3단계 10분',14]];
+// 주 3번 × 8주 순서(ST 번호)
+const SQ=[0,1,1, 2,2,3, 3,4,4, 5,5,6, 6,11,7, 8,8,9, 9,10,10, 4,11,9];
+function spos(day){let k=0;for(let i=0;i<day;i++){if(!D[i%7].st)continue;const v=L.sr?.[i];if(v==='e'){let j=k+1;while(j<23&&(SQ[j]===SQ[k]||SQ[j]===11))j++;k=j}else if(v==='y'||(!v&&i>=today()))k++;k=Math.min(k,23)}return k}
 const N=56,IDX=[0,1,2,2,-1,1,2,3],HARD=[2,3,6];
 const sets=(x,w)=>IDX[w]<0?Math.ceil(x[1][0]/2):x[1][IDX[w]];
 const $=s=>document.querySelector(s),W='일월화수목금토';
@@ -233,10 +237,10 @@ function draw(){
 const w=cur/7|0,d=D[cur%7],t=dt(cur);
 let h=`<div class="top"><button class="b" id="p" ${cur?'':'disabled'} aria-label="전날">이전</button><span>${w+1}주차 · ${t.getMonth()+1}월 ${t.getDate()}일 ${W[t.getDay()]}${cur===today()?' · 오늘':''}</span><button class="b" id="n" ${cur<N-1?'':'disabled'} aria-label="다음 날">다음</button></div><h1>${d.n}</h1><p class="m">${d.s}</p>`;
 if(d.rest)h+=`<div class="c"><h3>${cur===N-1?'8주 끝. 첫날과 비교하기':'오늘 할 일'}</h3><ul><li>웨이트는 쉬고 편하게 40~60분 걷기</li><li>아침에 체중, 배꼽 높이 허리둘레</li><li>첫날과 같은 자리에서 앞·옆 사진</li></ul></div>`;
-if(w===4&&!d.rest)h+=`<div class="note">가볍게 하는 주예요. 힘이 남아도 더 하지 마세요. 밥은 매일 한 공기 더 드세요.</div>`;
+if(w===4&&!d.rest)h+=`<div class="note">가볍게 하는 주예요. ${d.iv?"천국의 계단만 도전하고 나머지는 가볍게 해요.":"힘이 남아도 더 하지 마세요."} 밥은 매일 한 공기 더 드세요.</div>`;
 if(cur===0)h+=`<div class="note">오늘 운동 전에 체중, 허리둘레, 앞·옆 사진을 남겨 두세요. 8주 뒤에 비교할 기준이에요.</div>`;
-const stair=()=>{const [a,m,e,k,n0]=ST[w],test=d.iv&&w===7,n=n0+(d.iv&&w!==4?1:0),T=test?24:n*(m+k)+4;
-return `<div class="c"><h3>천국의 계단 ${T}분</h3><div class="do">${test?'4단계 20분, 안 쉬고 도전':`${a}단계 ${m}분 + ${e}단계 ${k}분 × ${n}번`}</div><p>시작 2분과 마지막 2분은 2단계로 천천히.</p><p>가슴을 들고, 발은 뒤꿈치까지 디뎌요. 손잡이는 살짝만 잡고 몸을 기대지 마세요. <a href="${Y}zeokcdKDUNY?t=42">영상</a></p><p class="m">숨이 너무 차면 멈추지 말고 한 단계 내려요. 허리가 불편하면 그날은 경사 걷기 20분으로 바꿔요.</p>${d.iv?`<p><b>끝나고 걷기 ${w===4?10:20}분.</b> 숨이 편해지는 속도로.</p>`:''}</div>`};
+const stair=()=>{const k=spos(cur),[what,T]=ST[SQ[k]],v=L.sr?.[cur],nx=SQ.slice(k+1).find(q=>q!==SQ[k]);
+return `<div class="c"><h3>천국의 계단 ${T}분</h3><div class="do">${what}</div><p>시작 2분과 마지막 2분은 2단계로 천천히.</p><p>가슴을 들고, 발은 뒤꿈치까지 디뎌요. 손잡이는 살짝만 잡고 몸을 기대지 마세요. <a href="${Y}zeokcdKDUNY?t=42">영상</a></p><p class="m">숨이 너무 차면 멈추지 말고 한 단계 내려요. 허리가 불편하면 그날은 경사 걷기 20분으로 바꿔요.</p>${d.iv?`<p><b>끝나고 걷기 ${w===4?10:20}분.</b> 숨이 편해지는 속도로.</p>`:''}<p><b>타고 나서 눌러 주세요</b></p><div class="sr">${[['y','끝까지 탔어요'],['n','못 끝냈어요'],['e','너무 쉬웠어요']].map(([q,t])=>`<button class="b" data-sr="${q}" aria-pressed="${v===q}">${t}</button>`).join('')}</div><p class="m">${v==='n'?'괜찮아요. 다음번에 같은 걸 한 번 더 해요.':v?`다음번: ${ST[SQ[spos(cur+1)]][0]}`:nx===undefined?'':'안 누르면 다음번에도 같은 게 나와요.'}</p></div>`};
 if(d.iv)h+=stair();
 d.x.forEach((x,i)=>{const [nm,s,r,rs,tip,v,alt,pr,tech]=x,n=sets(x,w),pv=prev(nm),lg=L['d'+cur]?.[nm]||[];
 const hold=/팔로프|들고 걷기|니업|푸시업/.test(nm);
@@ -247,9 +251,10 @@ if(d.st&&!d.iv)h+=stair();
 if(d.z)h+=`<div class="c"><h3>경사 걷기</h3><div class="do">${w===4?20:d.z===2?40:w>1?30:20}분</div><p class="m">경사 8~10, 속도 5~5.5. 말은 되지만 노래는 안 되는 정도. <a href="${Y}LKR07K9Azug?t=271">영상</a></p></div>`;
 h+=`<p class="m">하루 걸음은 1만 보 이상. 아침 교정 10분은 규칙 탭에 있어요.</p><details><summary>시작 날짜 바꾸기 · 기록 옮기기</summary><p><label>시작 날짜<input type="date" id="sd" value="${start}"></label></p><button class="b" id="cp">기록 전체 복사</button><p class="m" id="cm">기록은 이 휴대폰 브라우저에만 저장돼요. 방문 기록을 지우면 함께 사라질 수 있으니 일주일에 한 번 복사해 메모에 붙여 두세요.</p></details>`;
 $('#w').innerHTML=h;
+document.querySelectorAll('[data-sr]').forEach(b=>b.onclick=()=>{const o=L.sr??={},q=b.dataset.sr;if(o[cur]===q)delete o[cur];else o[cur]=q;save();draw()});
 $('#p').onclick=()=>{cur--;draw();scrollTo(0,0)};$('#n').onclick=()=>{cur++;draw();scrollTo(0,0)};
 $('#sd').onchange=e=>{if(!e.target.value)return;start=L.start=e.target.value;save();cur=Math.max(0,Math.min(N-1,today()));draw()};
-$('#cp').onclick=async()=>{let o='';for(let i=0;i<N;i++){const r=L['d'+i];if(!r)continue;let s='';for(const k in r){const z=r[k].filter(v=>v&&(v[0]||v[1])).map(v=>(v[0]||'-')+'×'+(v[1]||'-'));if(z.length)s+=k+': '+z.join(', ')+'\n'}if(s)o+=(dt(i).getMonth()+1)+'/'+dt(i).getDate()+' '+D[i%7].n+'\n'+s+'\n'}
+$('#cp').onclick=async()=>{let o='';for(let i=0;i<N;i++){const r=L['d'+i]||{},v=L.sr?.[i];let s=v?'천국의 계단 '+ST[SQ[spos(i)]][0]+': '+({y:'끝까지',n:'못 끝냄',e:'쉬움'})[v]+'\n':'';for(const k in r){const z=r[k].filter(v=>v&&(v[0]||v[1])).map(v=>(v[0]||'-')+'×'+(v[1]||'-'));if(z.length)s+=k+': '+z.join(', ')+'\n'}if(s)o+=(dt(i).getMonth()+1)+'/'+dt(i).getDate()+' '+D[i%7].n+'\n'+s+'\n'}
 try{await navigator.clipboard.writeText(o||'아직 기록이 없어요');$('#cm').textContent=o?'복사했어요. 메모에 붙여 넣으세요.':'아직 기록이 없어요.'}catch(e){$('#cm').textContent=o||'아직 기록이 없어요.'}};
 }
 $('#w').addEventListener('input',e=>{const a=e.target.dataset;if(!a.n)return;const r=((L['d'+cur]??={})[a.n]??=[]);(r[a.k]??=['',''])[a.j]=e.target.value.replace(/[^0-9.]/g,'');save()});
